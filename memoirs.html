@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наші Спогади 💖</title>
+    <!-- Підключаємо той самий файл стилів, щоб зберігся фон -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="memoirs-body">
+<div id="hearts-container"></div>
+
+    <!-- Кнопка повернення на головну сторінку -->
+    <a href="index.html" class="back-btn">⬅ На головну</a>
+
+    <!-- Головний блок галереї -->
+    <div class="gallery-wrapper">
+        
+        <!-- Стрілка вліво -->
+        <button id="prev-btn" class="nav-btn">❮</button>
+
+        <!-- Центральна частина зі спогадом -->
+        <div class="memoir-content">
+            <!-- Місце для фото -->
+            <img id="main-photo" src="" alt="Завантаження...">
+            
+            <!-- Місце для тексту -->
+            <p id="main-text">Текст завантажується...</p>
+            
+            <!-- Місце для медіа (голосових або відео) -->
+            <div id="media-container"></div>
+        </div>
+
+        <!-- Стрілка вправо -->
+        <button id="next-btn" class="nav-btn">❯</button>
+        
+    </div>
+
+    <!-- Підключаємо новий файл логіки (його створимо наступним кроком) -->
+<audio id="bg-music" loop>
+        <source src="media/bg-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+    <script src="memoirs.js"></script>
+</body>
+</html>
